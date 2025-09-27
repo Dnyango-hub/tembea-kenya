@@ -1,0 +1,72 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color:rgb(5, 215, 5);
+    padding: 1%;
+    text-transform: capitalize;
+    margin-bottom: 0%;
+}
+#nav a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+#Home{
+        background-image: linear-gradient(rgba(0, 0, 0, 0.644),rgba(0, 0, 0, 0.682),rgba(0, 0, 0, 0.691)) ,url("https://images.pexels.com/photos/34022268/pexels-photo-34022268.jpeg");
+    height: 80vh;
+    background-size: cover;
+    margin-top: 0%;
+    color: #fff;
+    text-align: center;
+    font-family: sans-serif;
+}
+#Home h1{
+    padding-top: 10%;
+}
+#about{
+    display: flex;
+}
+.one{
+    width:50vw ;
+    padding: 5%;
+    font-family: sans-serif;
+}
+.two{
+    width: 50vw;
+    padding: 2%;
+}
+.two img{
+    width: 40vw;
+    border-radius: 25% 0 25% 0;
+}
+.tour img{
+    width: 25vw;
+    height: 180px;
+    padding: 2%;
+    border-radius: 5655px;
+}
+#packages{
+    font-family: sans-serif;
+    text-align: center;
+    display: flex;
+}
+.tour{
+    padding: 2%;
+    border: black 1px dashed;
+    margin: 5px;
+    background-color: aquamarine;
+}
+#gallery{
+    height: 25vh;
+    width: 25vw;
+    padding: 2%;
+    border-radius: 5665px;
+}
+#footer{
+    text-align: center;
+    font-family: sans-serif;
+    background-color: green;
+    color: aliceblue;
+    padding: 5%;
+    margin-top: 2%;
+}
